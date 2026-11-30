@@ -28,114 +28,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:9201b44aa765e34080261dabe7690ee4@planet-fitness-hours-calendar
-DTSTAMP:20261123T134535Z
-DTSTART;TZID=America/Los_Angeles:20261123T000000
-DTEND;TZID=America/Los_Angeles:20261124T000000
-SUMMARY:PF Milwaukie: Open 24 hours
-DESCRIPTION:Club opening hours (not classes) for Planet Fitness Milwaukie (
- Hwy 224 & SE Oak St).\nHours as published on planetfitness.com – confirm
-  with the club before visiting.\nSource: https://www.planetfitness.com/gym
- s/milwaukie-hwy-224-se-oak-st-or (hours data 5fb38fbc167b)
-LOCATION:Planet Fitness\, 10898 SE Oak St\, Milwaukie\, OR 97222
-URL:https://www.planetfitness.com/gyms/milwaukie-hwy-224-se-oak-st-or
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:83c37be2a77cce57af5acc90c9829598@planet-fitness-hours-calendar
-DTSTAMP:20261123T134535Z
-DTSTART;TZID=America/Los_Angeles:20261124T000000
-DTEND;TZID=America/Los_Angeles:20261125T000000
-SUMMARY:PF Milwaukie: Open 24 hours
-DESCRIPTION:Club opening hours (not classes) for Planet Fitness Milwaukie (
- Hwy 224 & SE Oak St).\nHours as published on planetfitness.com – confirm
-  with the club before visiting.\nSource: https://www.planetfitness.com/gym
- s/milwaukie-hwy-224-se-oak-st-or (hours data 5fb38fbc167b)
-LOCATION:Planet Fitness\, 10898 SE Oak St\, Milwaukie\, OR 97222
-URL:https://www.planetfitness.com/gyms/milwaukie-hwy-224-se-oak-st-or
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:b97161aedbb74433d6de95463ac81eb6@planet-fitness-hours-calendar
-DTSTAMP:20261123T134535Z
-DTSTART;TZID=America/Los_Angeles:20261125T000000
-DTEND;TZID=America/Los_Angeles:20261126T000000
-SUMMARY:PF Milwaukie: Open 24 hours
-DESCRIPTION:Club opening hours (not classes) for Planet Fitness Milwaukie (
- Hwy 224 & SE Oak St).\nHours as published on planetfitness.com – confirm
-  with the club before visiting.\nSource: https://www.planetfitness.com/gym
- s/milwaukie-hwy-224-se-oak-st-or (hours data 5fb38fbc167b)
-LOCATION:Planet Fitness\, 10898 SE Oak St\, Milwaukie\, OR 97222
-URL:https://www.planetfitness.com/gyms/milwaukie-hwy-224-se-oak-st-or
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:4395886c5137673e95796ba770124007@planet-fitness-hours-calendar
-DTSTAMP:20261123T134535Z
-DTSTART;TZID=America/Los_Angeles:20261126T000000
-DTEND;TZID=America/Los_Angeles:20261127T000000
-SUMMARY:PF Milwaukie: Open 24 hours (Thanksgiving: holiday hours unconfirme
- d)
-DESCRIPTION:Club opening hours (not classes) for Planet Fitness Milwaukie (
- Hwy 224 & SE Oak St).\nThanksgiving: Planet Fitness has not published holi
- day hours for this date. Regular hours shown – UNCONFIRMED\, check with 
- the club.\nHours as published on planetfitness.com – confirm with the cl
- ub before visiting.\nSource: https://www.planetfitness.com/gyms/milwaukie-
- hwy-224-se-oak-st-or (hours data 5fb38fbc167b)
-LOCATION:Planet Fitness\, 10898 SE Oak St\, Milwaukie\, OR 97222
-URL:https://www.planetfitness.com/gyms/milwaukie-hwy-224-se-oak-st-or
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:83890c0f9da854bebfe6636d9026b899@planet-fitness-hours-calendar
-DTSTAMP:20261123T134535Z
-DTSTART;TZID=America/Los_Angeles:20261127T000000
-DTEND;TZID=America/Los_Angeles:20261127T220000
-SUMMARY:PF Milwaukie: Open 12:00 AM – 10:00 PM
-DESCRIPTION:Club opening hours (not classes) for Planet Fitness Milwaukie (
- Hwy 224 & SE Oak St).\nHours as published on planetfitness.com – confirm
-  with the club before visiting.\nSource: https://www.planetfitness.com/gym
- s/milwaukie-hwy-224-se-oak-st-or (hours data 5fb38fbc167b)
-LOCATION:Planet Fitness\, 10898 SE Oak St\, Milwaukie\, OR 97222
-URL:https://www.planetfitness.com/gyms/milwaukie-hwy-224-se-oak-st-or
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:1b45b3ff5871334e295edd8af215b091@planet-fitness-hours-calendar
-DTSTAMP:20261123T134535Z
-DTSTART;TZID=America/Los_Angeles:20261128T060000
-DTEND;TZID=America/Los_Angeles:20261128T220000
-SUMMARY:PF Milwaukie: Open 6:00 AM – 10:00 PM
-DESCRIPTION:Club opening hours (not classes) for Planet Fitness Milwaukie (
- Hwy 224 & SE Oak St).\nHours as published on planetfitness.com – confirm
-  with the club before visiting.\nSource: https://www.planetfitness.com/gym
- s/milwaukie-hwy-224-se-oak-st-or (hours data 5fb38fbc167b)
-LOCATION:Planet Fitness\, 10898 SE Oak St\, Milwaukie\, OR 97222
-URL:https://www.planetfitness.com/gyms/milwaukie-hwy-224-se-oak-st-or
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:ace91ef2f28e5e612a221bb91a901416@planet-fitness-hours-calendar
-DTSTAMP:20261123T134535Z
-DTSTART;TZID=America/Los_Angeles:20261129T060000
-DTEND;TZID=America/Los_Angeles:20261129T220000
-SUMMARY:PF Milwaukie: Open 6:00 AM – 10:00 PM
-DESCRIPTION:Club opening hours (not classes) for Planet Fitness Milwaukie (
- Hwy 224 & SE Oak St).\nHours as published on planetfitness.com – confirm
-  with the club before visiting.\nSource: https://www.planetfitness.com/gym
- s/milwaukie-hwy-224-se-oak-st-or (hours data 5fb38fbc167b)
-LOCATION:Planet Fitness\, 10898 SE Oak St\, Milwaukie\, OR 97222
-URL:https://www.planetfitness.com/gyms/milwaukie-hwy-224-se-oak-st-or
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:5557c74799175782dfd1ee4c61e48da2@planet-fitness-hours-calendar
 DTSTAMP:20261123T134535Z
 DTSTART;TZID=America/Los_Angeles:20261130T000000
@@ -1382,6 +1274,111 @@ UID:b38b54143a47bc283f452cf1c2e69891@planet-fitness-hours-calendar
 DTSTAMP:20261123T134535Z
 DTSTART;TZID=America/Los_Angeles:20270220T060000
 DTEND;TZID=America/Los_Angeles:20270220T220000
+SUMMARY:PF Milwaukie: Open 6:00 AM – 10:00 PM
+DESCRIPTION:Club opening hours (not classes) for Planet Fitness Milwaukie (
+ Hwy 224 & SE Oak St).\nHours as published on planetfitness.com – confirm
+  with the club before visiting.\nSource: https://www.planetfitness.com/gym
+ s/milwaukie-hwy-224-se-oak-st-or (hours data 5fb38fbc167b)
+LOCATION:Planet Fitness\, 10898 SE Oak St\, Milwaukie\, OR 97222
+URL:https://www.planetfitness.com/gyms/milwaukie-hwy-224-se-oak-st-or
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bb5dd018a255cffe4954df57a7e0f10c@planet-fitness-hours-calendar
+DTSTAMP:20261123T134535Z
+DTSTART;TZID=America/Los_Angeles:20270221T060000
+DTEND;TZID=America/Los_Angeles:20270221T220000
+SUMMARY:PF Milwaukie: Open 6:00 AM – 10:00 PM
+DESCRIPTION:Club opening hours (not classes) for Planet Fitness Milwaukie (
+ Hwy 224 & SE Oak St).\nHours as published on planetfitness.com – confirm
+  with the club before visiting.\nSource: https://www.planetfitness.com/gym
+ s/milwaukie-hwy-224-se-oak-st-or (hours data 5fb38fbc167b)
+LOCATION:Planet Fitness\, 10898 SE Oak St\, Milwaukie\, OR 97222
+URL:https://www.planetfitness.com/gyms/milwaukie-hwy-224-se-oak-st-or
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:9fdc11517f9e50d2afc44627c80cbb84@planet-fitness-hours-calendar
+DTSTAMP:20261123T134535Z
+DTSTART;TZID=America/Los_Angeles:20270222T000000
+DTEND;TZID=America/Los_Angeles:20270223T000000
+SUMMARY:PF Milwaukie: Open 24 hours
+DESCRIPTION:Club opening hours (not classes) for Planet Fitness Milwaukie (
+ Hwy 224 & SE Oak St).\nHours as published on planetfitness.com – confirm
+  with the club before visiting.\nSource: https://www.planetfitness.com/gym
+ s/milwaukie-hwy-224-se-oak-st-or (hours data 5fb38fbc167b)
+LOCATION:Planet Fitness\, 10898 SE Oak St\, Milwaukie\, OR 97222
+URL:https://www.planetfitness.com/gyms/milwaukie-hwy-224-se-oak-st-or
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:138e56d0a27fb0bf98b82f6361124325@planet-fitness-hours-calendar
+DTSTAMP:20261123T134535Z
+DTSTART;TZID=America/Los_Angeles:20270223T000000
+DTEND;TZID=America/Los_Angeles:20270224T000000
+SUMMARY:PF Milwaukie: Open 24 hours
+DESCRIPTION:Club opening hours (not classes) for Planet Fitness Milwaukie (
+ Hwy 224 & SE Oak St).\nHours as published on planetfitness.com – confirm
+  with the club before visiting.\nSource: https://www.planetfitness.com/gym
+ s/milwaukie-hwy-224-se-oak-st-or (hours data 5fb38fbc167b)
+LOCATION:Planet Fitness\, 10898 SE Oak St\, Milwaukie\, OR 97222
+URL:https://www.planetfitness.com/gyms/milwaukie-hwy-224-se-oak-st-or
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:38db72ad9e71e79b86a7617f83d46a0f@planet-fitness-hours-calendar
+DTSTAMP:20261123T134535Z
+DTSTART;TZID=America/Los_Angeles:20270224T000000
+DTEND;TZID=America/Los_Angeles:20270225T000000
+SUMMARY:PF Milwaukie: Open 24 hours
+DESCRIPTION:Club opening hours (not classes) for Planet Fitness Milwaukie (
+ Hwy 224 & SE Oak St).\nHours as published on planetfitness.com – confirm
+  with the club before visiting.\nSource: https://www.planetfitness.com/gym
+ s/milwaukie-hwy-224-se-oak-st-or (hours data 5fb38fbc167b)
+LOCATION:Planet Fitness\, 10898 SE Oak St\, Milwaukie\, OR 97222
+URL:https://www.planetfitness.com/gyms/milwaukie-hwy-224-se-oak-st-or
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:53525f5ec2326f050cbc7cdb2adef2d0@planet-fitness-hours-calendar
+DTSTAMP:20261123T134535Z
+DTSTART;TZID=America/Los_Angeles:20270225T000000
+DTEND;TZID=America/Los_Angeles:20270226T000000
+SUMMARY:PF Milwaukie: Open 24 hours
+DESCRIPTION:Club opening hours (not classes) for Planet Fitness Milwaukie (
+ Hwy 224 & SE Oak St).\nHours as published on planetfitness.com – confirm
+  with the club before visiting.\nSource: https://www.planetfitness.com/gym
+ s/milwaukie-hwy-224-se-oak-st-or (hours data 5fb38fbc167b)
+LOCATION:Planet Fitness\, 10898 SE Oak St\, Milwaukie\, OR 97222
+URL:https://www.planetfitness.com/gyms/milwaukie-hwy-224-se-oak-st-or
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:c3be7a6aa5751e57052f5919e521a447@planet-fitness-hours-calendar
+DTSTAMP:20261123T134535Z
+DTSTART;TZID=America/Los_Angeles:20270226T000000
+DTEND;TZID=America/Los_Angeles:20270226T220000
+SUMMARY:PF Milwaukie: Open 12:00 AM – 10:00 PM
+DESCRIPTION:Club opening hours (not classes) for Planet Fitness Milwaukie (
+ Hwy 224 & SE Oak St).\nHours as published on planetfitness.com – confirm
+  with the club before visiting.\nSource: https://www.planetfitness.com/gym
+ s/milwaukie-hwy-224-se-oak-st-or (hours data 5fb38fbc167b)
+LOCATION:Planet Fitness\, 10898 SE Oak St\, Milwaukie\, OR 97222
+URL:https://www.planetfitness.com/gyms/milwaukie-hwy-224-se-oak-st-or
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ed8ed99d278a8d334922b6afd6a90318@planet-fitness-hours-calendar
+DTSTAMP:20261123T134535Z
+DTSTART;TZID=America/Los_Angeles:20270227T060000
+DTEND;TZID=America/Los_Angeles:20270227T220000
 SUMMARY:PF Milwaukie: Open 6:00 AM – 10:00 PM
 DESCRIPTION:Club opening hours (not classes) for Planet Fitness Milwaukie (
  Hwy 224 & SE Oak St).\nHours as published on planetfitness.com – confirm

@@ -28,113 +28,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:a907e69d29a240d49ff7eb60a175b5b1@planet-fitness-hours-calendar
-DTSTAMP:20261123T134535Z
-DTSTART;TZID=America/Los_Angeles:20261123T000000
-DTEND;TZID=America/Los_Angeles:20261124T000000
-SUMMARY:PF SE 82nd: Open 24 hours
-DESCRIPTION:Club opening hours (not classes) for Planet Fitness Portland SE
-  82nd (Clackamas).\nHours as published on planetfitness.com – confirm wi
- th the club before visiting.\nSource: https://www.planetfitness.com/gyms/p
- ortland-se-82nd-clackamas-or (hours data 5fb38fbc167b)
-LOCATION:Planet Fitness\, 10319 SE 82nd Ave\, Portland\, OR 97266
-URL:https://www.planetfitness.com/gyms/portland-se-82nd-clackamas-or
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:b48f9a94c5f6452f1441e5eb7b82979a@planet-fitness-hours-calendar
-DTSTAMP:20261123T134535Z
-DTSTART;TZID=America/Los_Angeles:20261124T000000
-DTEND;TZID=America/Los_Angeles:20261125T000000
-SUMMARY:PF SE 82nd: Open 24 hours
-DESCRIPTION:Club opening hours (not classes) for Planet Fitness Portland SE
-  82nd (Clackamas).\nHours as published on planetfitness.com – confirm wi
- th the club before visiting.\nSource: https://www.planetfitness.com/gyms/p
- ortland-se-82nd-clackamas-or (hours data 5fb38fbc167b)
-LOCATION:Planet Fitness\, 10319 SE 82nd Ave\, Portland\, OR 97266
-URL:https://www.planetfitness.com/gyms/portland-se-82nd-clackamas-or
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:d6f1e2bb0c8013f7c633a6fd04f666b8@planet-fitness-hours-calendar
-DTSTAMP:20261123T134535Z
-DTSTART;TZID=America/Los_Angeles:20261125T000000
-DTEND;TZID=America/Los_Angeles:20261126T000000
-SUMMARY:PF SE 82nd: Open 24 hours
-DESCRIPTION:Club opening hours (not classes) for Planet Fitness Portland SE
-  82nd (Clackamas).\nHours as published on planetfitness.com – confirm wi
- th the club before visiting.\nSource: https://www.planetfitness.com/gyms/p
- ortland-se-82nd-clackamas-or (hours data 5fb38fbc167b)
-LOCATION:Planet Fitness\, 10319 SE 82nd Ave\, Portland\, OR 97266
-URL:https://www.planetfitness.com/gyms/portland-se-82nd-clackamas-or
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:819d50970d3cd449329838abe5134e1b@planet-fitness-hours-calendar
-DTSTAMP:20261123T134535Z
-DTSTART;TZID=America/Los_Angeles:20261126T000000
-DTEND;TZID=America/Los_Angeles:20261127T000000
-SUMMARY:PF SE 82nd: Open 24 hours (Thanksgiving: holiday hours unconfirmed)
-DESCRIPTION:Club opening hours (not classes) for Planet Fitness Portland SE
-  82nd (Clackamas).\nThanksgiving: Planet Fitness has not published holiday
-  hours for this date. Regular hours shown – UNCONFIRMED\, check with the
-  club.\nHours as published on planetfitness.com – confirm with the club 
- before visiting.\nSource: https://www.planetfitness.com/gyms/portland-se-8
- 2nd-clackamas-or (hours data 5fb38fbc167b)
-LOCATION:Planet Fitness\, 10319 SE 82nd Ave\, Portland\, OR 97266
-URL:https://www.planetfitness.com/gyms/portland-se-82nd-clackamas-or
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:205e8681e0f22b6902d18f8c9a7ce494@planet-fitness-hours-calendar
-DTSTAMP:20261123T134535Z
-DTSTART;TZID=America/Los_Angeles:20261127T000000
-DTEND;TZID=America/Los_Angeles:20261127T220000
-SUMMARY:PF SE 82nd: Open 12:00 AM – 10:00 PM
-DESCRIPTION:Club opening hours (not classes) for Planet Fitness Portland SE
-  82nd (Clackamas).\nHours as published on planetfitness.com – confirm wi
- th the club before visiting.\nSource: https://www.planetfitness.com/gyms/p
- ortland-se-82nd-clackamas-or (hours data 5fb38fbc167b)
-LOCATION:Planet Fitness\, 10319 SE 82nd Ave\, Portland\, OR 97266
-URL:https://www.planetfitness.com/gyms/portland-se-82nd-clackamas-or
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:2cf018ea4b4035a1d386da108d9de3a6@planet-fitness-hours-calendar
-DTSTAMP:20261123T134535Z
-DTSTART;TZID=America/Los_Angeles:20261128T060000
-DTEND;TZID=America/Los_Angeles:20261128T220000
-SUMMARY:PF SE 82nd: Open 6:00 AM – 10:00 PM
-DESCRIPTION:Club opening hours (not classes) for Planet Fitness Portland SE
-  82nd (Clackamas).\nHours as published on planetfitness.com – confirm wi
- th the club before visiting.\nSource: https://www.planetfitness.com/gyms/p
- ortland-se-82nd-clackamas-or (hours data 5fb38fbc167b)
-LOCATION:Planet Fitness\, 10319 SE 82nd Ave\, Portland\, OR 97266
-URL:https://www.planetfitness.com/gyms/portland-se-82nd-clackamas-or
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:869c5e63a4084701c7dc6e6477f8bdfc@planet-fitness-hours-calendar
-DTSTAMP:20261123T134535Z
-DTSTART;TZID=America/Los_Angeles:20261129T060000
-DTEND;TZID=America/Los_Angeles:20261129T220000
-SUMMARY:PF SE 82nd: Open 6:00 AM – 10:00 PM
-DESCRIPTION:Club opening hours (not classes) for Planet Fitness Portland SE
-  82nd (Clackamas).\nHours as published on planetfitness.com – confirm wi
- th the club before visiting.\nSource: https://www.planetfitness.com/gyms/p
- ortland-se-82nd-clackamas-or (hours data 5fb38fbc167b)
-LOCATION:Planet Fitness\, 10319 SE 82nd Ave\, Portland\, OR 97266
-URL:https://www.planetfitness.com/gyms/portland-se-82nd-clackamas-or
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:77cafeee1d9ae415dad747ed4bafe958@planet-fitness-hours-calendar
 DTSTAMP:20261123T134535Z
 DTSTART;TZID=America/Los_Angeles:20261130T000000
@@ -1381,6 +1274,111 @@ UID:228f1df12c9d0c8e2cbd494022bb4c34@planet-fitness-hours-calendar
 DTSTAMP:20261123T134535Z
 DTSTART;TZID=America/Los_Angeles:20270220T060000
 DTEND;TZID=America/Los_Angeles:20270220T220000
+SUMMARY:PF SE 82nd: Open 6:00 AM – 10:00 PM
+DESCRIPTION:Club opening hours (not classes) for Planet Fitness Portland SE
+  82nd (Clackamas).\nHours as published on planetfitness.com – confirm wi
+ th the club before visiting.\nSource: https://www.planetfitness.com/gyms/p
+ ortland-se-82nd-clackamas-or (hours data 5fb38fbc167b)
+LOCATION:Planet Fitness\, 10319 SE 82nd Ave\, Portland\, OR 97266
+URL:https://www.planetfitness.com/gyms/portland-se-82nd-clackamas-or
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:d530ed73c7211991b7cd8ef811d65f2e@planet-fitness-hours-calendar
+DTSTAMP:20261123T134535Z
+DTSTART;TZID=America/Los_Angeles:20270221T060000
+DTEND;TZID=America/Los_Angeles:20270221T220000
+SUMMARY:PF SE 82nd: Open 6:00 AM – 10:00 PM
+DESCRIPTION:Club opening hours (not classes) for Planet Fitness Portland SE
+  82nd (Clackamas).\nHours as published on planetfitness.com – confirm wi
+ th the club before visiting.\nSource: https://www.planetfitness.com/gyms/p
+ ortland-se-82nd-clackamas-or (hours data 5fb38fbc167b)
+LOCATION:Planet Fitness\, 10319 SE 82nd Ave\, Portland\, OR 97266
+URL:https://www.planetfitness.com/gyms/portland-se-82nd-clackamas-or
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:8109b43af6c5cff5af2ed15ca7b1aec9@planet-fitness-hours-calendar
+DTSTAMP:20261123T134535Z
+DTSTART;TZID=America/Los_Angeles:20270222T000000
+DTEND;TZID=America/Los_Angeles:20270223T000000
+SUMMARY:PF SE 82nd: Open 24 hours
+DESCRIPTION:Club opening hours (not classes) for Planet Fitness Portland SE
+  82nd (Clackamas).\nHours as published on planetfitness.com – confirm wi
+ th the club before visiting.\nSource: https://www.planetfitness.com/gyms/p
+ ortland-se-82nd-clackamas-or (hours data 5fb38fbc167b)
+LOCATION:Planet Fitness\, 10319 SE 82nd Ave\, Portland\, OR 97266
+URL:https://www.planetfitness.com/gyms/portland-se-82nd-clackamas-or
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:de79edb1cd483523559c132c977232c9@planet-fitness-hours-calendar
+DTSTAMP:20261123T134535Z
+DTSTART;TZID=America/Los_Angeles:20270223T000000
+DTEND;TZID=America/Los_Angeles:20270224T000000
+SUMMARY:PF SE 82nd: Open 24 hours
+DESCRIPTION:Club opening hours (not classes) for Planet Fitness Portland SE
+  82nd (Clackamas).\nHours as published on planetfitness.com – confirm wi
+ th the club before visiting.\nSource: https://www.planetfitness.com/gyms/p
+ ortland-se-82nd-clackamas-or (hours data 5fb38fbc167b)
+LOCATION:Planet Fitness\, 10319 SE 82nd Ave\, Portland\, OR 97266
+URL:https://www.planetfitness.com/gyms/portland-se-82nd-clackamas-or
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:34298fdd042e2cbf15beff84a23068f7@planet-fitness-hours-calendar
+DTSTAMP:20261123T134535Z
+DTSTART;TZID=America/Los_Angeles:20270224T000000
+DTEND;TZID=America/Los_Angeles:20270225T000000
+SUMMARY:PF SE 82nd: Open 24 hours
+DESCRIPTION:Club opening hours (not classes) for Planet Fitness Portland SE
+  82nd (Clackamas).\nHours as published on planetfitness.com – confirm wi
+ th the club before visiting.\nSource: https://www.planetfitness.com/gyms/p
+ ortland-se-82nd-clackamas-or (hours data 5fb38fbc167b)
+LOCATION:Planet Fitness\, 10319 SE 82nd Ave\, Portland\, OR 97266
+URL:https://www.planetfitness.com/gyms/portland-se-82nd-clackamas-or
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:a6e26b823ce5c96481b32327689a2333@planet-fitness-hours-calendar
+DTSTAMP:20261123T134535Z
+DTSTART;TZID=America/Los_Angeles:20270225T000000
+DTEND;TZID=America/Los_Angeles:20270226T000000
+SUMMARY:PF SE 82nd: Open 24 hours
+DESCRIPTION:Club opening hours (not classes) for Planet Fitness Portland SE
+  82nd (Clackamas).\nHours as published on planetfitness.com – confirm wi
+ th the club before visiting.\nSource: https://www.planetfitness.com/gyms/p
+ ortland-se-82nd-clackamas-or (hours data 5fb38fbc167b)
+LOCATION:Planet Fitness\, 10319 SE 82nd Ave\, Portland\, OR 97266
+URL:https://www.planetfitness.com/gyms/portland-se-82nd-clackamas-or
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bc83931b455ec3b02599f7f72a902d52@planet-fitness-hours-calendar
+DTSTAMP:20261123T134535Z
+DTSTART;TZID=America/Los_Angeles:20270226T000000
+DTEND;TZID=America/Los_Angeles:20270226T220000
+SUMMARY:PF SE 82nd: Open 12:00 AM – 10:00 PM
+DESCRIPTION:Club opening hours (not classes) for Planet Fitness Portland SE
+  82nd (Clackamas).\nHours as published on planetfitness.com – confirm wi
+ th the club before visiting.\nSource: https://www.planetfitness.com/gyms/p
+ ortland-se-82nd-clackamas-or (hours data 5fb38fbc167b)
+LOCATION:Planet Fitness\, 10319 SE 82nd Ave\, Portland\, OR 97266
+URL:https://www.planetfitness.com/gyms/portland-se-82nd-clackamas-or
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2571288fe7cc046181e49e95a9e8fe8f@planet-fitness-hours-calendar
+DTSTAMP:20261123T134535Z
+DTSTART;TZID=America/Los_Angeles:20270227T060000
+DTEND;TZID=America/Los_Angeles:20270227T220000
 SUMMARY:PF SE 82nd: Open 6:00 AM – 10:00 PM
 DESCRIPTION:Club opening hours (not classes) for Planet Fitness Portland SE
   82nd (Clackamas).\nHours as published on planetfitness.com – confirm wi
