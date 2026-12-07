@@ -28,216 +28,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:5557c74799175782dfd1ee4c61e48da2@planet-fitness-hours-calendar
-DTSTAMP:20261123T134535Z
-DTSTART;TZID=America/Los_Angeles:20261130T000000
-DTEND;TZID=America/Los_Angeles:20261201T000000
-SUMMARY:PF Milwaukie: Open 24 hours
-DESCRIPTION:Club opening hours (not classes) for Planet Fitness Milwaukie (
- Hwy 224 & SE Oak St).\nHours as published on planetfitness.com – confirm
-  with the club before visiting.\nSource: https://www.planetfitness.com/gym
- s/milwaukie-hwy-224-se-oak-st-or (hours data 5fb38fbc167b)
-LOCATION:Planet Fitness\, 10898 SE Oak St\, Milwaukie\, OR 97222
-URL:https://www.planetfitness.com/gyms/milwaukie-hwy-224-se-oak-st-or
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:77cafeee1d9ae415dad747ed4bafe958@planet-fitness-hours-calendar
-DTSTAMP:20261123T134535Z
-DTSTART;TZID=America/Los_Angeles:20261130T000000
-DTEND;TZID=America/Los_Angeles:20261201T000000
-SUMMARY:PF SE 82nd: Open 24 hours
-DESCRIPTION:Club opening hours (not classes) for Planet Fitness Portland SE
-  82nd (Clackamas).\nHours as published on planetfitness.com – confirm wi
- th the club before visiting.\nSource: https://www.planetfitness.com/gyms/p
- ortland-se-82nd-clackamas-or (hours data 5fb38fbc167b)
-LOCATION:Planet Fitness\, 10319 SE 82nd Ave\, Portland\, OR 97266
-URL:https://www.planetfitness.com/gyms/portland-se-82nd-clackamas-or
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:1d751aaafeb15f557502b1274fe6ea41@planet-fitness-hours-calendar
-DTSTAMP:20261123T134535Z
-DTSTART;TZID=America/Los_Angeles:20261201T000000
-DTEND;TZID=America/Los_Angeles:20261202T000000
-SUMMARY:PF Milwaukie: Open 24 hours
-DESCRIPTION:Club opening hours (not classes) for Planet Fitness Milwaukie (
- Hwy 224 & SE Oak St).\nHours as published on planetfitness.com – confirm
-  with the club before visiting.\nSource: https://www.planetfitness.com/gym
- s/milwaukie-hwy-224-se-oak-st-or (hours data 5fb38fbc167b)
-LOCATION:Planet Fitness\, 10898 SE Oak St\, Milwaukie\, OR 97222
-URL:https://www.planetfitness.com/gyms/milwaukie-hwy-224-se-oak-st-or
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:8c8e7729d396ccf8c85d1aabceeea10c@planet-fitness-hours-calendar
-DTSTAMP:20261123T134535Z
-DTSTART;TZID=America/Los_Angeles:20261201T000000
-DTEND;TZID=America/Los_Angeles:20261202T000000
-SUMMARY:PF SE 82nd: Open 24 hours
-DESCRIPTION:Club opening hours (not classes) for Planet Fitness Portland SE
-  82nd (Clackamas).\nHours as published on planetfitness.com – confirm wi
- th the club before visiting.\nSource: https://www.planetfitness.com/gyms/p
- ortland-se-82nd-clackamas-or (hours data 5fb38fbc167b)
-LOCATION:Planet Fitness\, 10319 SE 82nd Ave\, Portland\, OR 97266
-URL:https://www.planetfitness.com/gyms/portland-se-82nd-clackamas-or
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:1284648c3e49484baf2cf8818bd8cbfb@planet-fitness-hours-calendar
-DTSTAMP:20261123T134535Z
-DTSTART;TZID=America/Los_Angeles:20261202T000000
-DTEND;TZID=America/Los_Angeles:20261203T000000
-SUMMARY:PF Milwaukie: Open 24 hours
-DESCRIPTION:Club opening hours (not classes) for Planet Fitness Milwaukie (
- Hwy 224 & SE Oak St).\nHours as published on planetfitness.com – confirm
-  with the club before visiting.\nSource: https://www.planetfitness.com/gym
- s/milwaukie-hwy-224-se-oak-st-or (hours data 5fb38fbc167b)
-LOCATION:Planet Fitness\, 10898 SE Oak St\, Milwaukie\, OR 97222
-URL:https://www.planetfitness.com/gyms/milwaukie-hwy-224-se-oak-st-or
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:8da7be411cb48fefc8950f9a062ac93f@planet-fitness-hours-calendar
-DTSTAMP:20261123T134535Z
-DTSTART;TZID=America/Los_Angeles:20261202T000000
-DTEND;TZID=America/Los_Angeles:20261203T000000
-SUMMARY:PF SE 82nd: Open 24 hours
-DESCRIPTION:Club opening hours (not classes) for Planet Fitness Portland SE
-  82nd (Clackamas).\nHours as published on planetfitness.com – confirm wi
- th the club before visiting.\nSource: https://www.planetfitness.com/gyms/p
- ortland-se-82nd-clackamas-or (hours data 5fb38fbc167b)
-LOCATION:Planet Fitness\, 10319 SE 82nd Ave\, Portland\, OR 97266
-URL:https://www.planetfitness.com/gyms/portland-se-82nd-clackamas-or
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:3c0813947e32b031192e558ff36a17cb@planet-fitness-hours-calendar
-DTSTAMP:20261123T134535Z
-DTSTART;TZID=America/Los_Angeles:20261203T000000
-DTEND;TZID=America/Los_Angeles:20261204T000000
-SUMMARY:PF SE 82nd: Open 24 hours
-DESCRIPTION:Club opening hours (not classes) for Planet Fitness Portland SE
-  82nd (Clackamas).\nHours as published on planetfitness.com – confirm wi
- th the club before visiting.\nSource: https://www.planetfitness.com/gyms/p
- ortland-se-82nd-clackamas-or (hours data 5fb38fbc167b)
-LOCATION:Planet Fitness\, 10319 SE 82nd Ave\, Portland\, OR 97266
-URL:https://www.planetfitness.com/gyms/portland-se-82nd-clackamas-or
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:99a49908e160f4ab3053523eab6c8a53@planet-fitness-hours-calendar
-DTSTAMP:20261123T134535Z
-DTSTART;TZID=America/Los_Angeles:20261203T000000
-DTEND;TZID=America/Los_Angeles:20261204T000000
-SUMMARY:PF Milwaukie: Open 24 hours
-DESCRIPTION:Club opening hours (not classes) for Planet Fitness Milwaukie (
- Hwy 224 & SE Oak St).\nHours as published on planetfitness.com – confirm
-  with the club before visiting.\nSource: https://www.planetfitness.com/gym
- s/milwaukie-hwy-224-se-oak-st-or (hours data 5fb38fbc167b)
-LOCATION:Planet Fitness\, 10898 SE Oak St\, Milwaukie\, OR 97222
-URL:https://www.planetfitness.com/gyms/milwaukie-hwy-224-se-oak-st-or
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:b76f141b0853860c5f94450d1405af42@planet-fitness-hours-calendar
-DTSTAMP:20261123T134535Z
-DTSTART;TZID=America/Los_Angeles:20261204T000000
-DTEND;TZID=America/Los_Angeles:20261204T220000
-SUMMARY:PF Milwaukie: Open 12:00 AM – 10:00 PM
-DESCRIPTION:Club opening hours (not classes) for Planet Fitness Milwaukie (
- Hwy 224 & SE Oak St).\nHours as published on planetfitness.com – confirm
-  with the club before visiting.\nSource: https://www.planetfitness.com/gym
- s/milwaukie-hwy-224-se-oak-st-or (hours data 5fb38fbc167b)
-LOCATION:Planet Fitness\, 10898 SE Oak St\, Milwaukie\, OR 97222
-URL:https://www.planetfitness.com/gyms/milwaukie-hwy-224-se-oak-st-or
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:f29b486c92f620677e6dc7e63a9448e3@planet-fitness-hours-calendar
-DTSTAMP:20261123T134535Z
-DTSTART;TZID=America/Los_Angeles:20261204T000000
-DTEND;TZID=America/Los_Angeles:20261204T220000
-SUMMARY:PF SE 82nd: Open 12:00 AM – 10:00 PM
-DESCRIPTION:Club opening hours (not classes) for Planet Fitness Portland SE
-  82nd (Clackamas).\nHours as published on planetfitness.com – confirm wi
- th the club before visiting.\nSource: https://www.planetfitness.com/gyms/p
- ortland-se-82nd-clackamas-or (hours data 5fb38fbc167b)
-LOCATION:Planet Fitness\, 10319 SE 82nd Ave\, Portland\, OR 97266
-URL:https://www.planetfitness.com/gyms/portland-se-82nd-clackamas-or
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:68d3b786dcbdc3dc8c7007316cde1495@planet-fitness-hours-calendar
-DTSTAMP:20261123T134535Z
-DTSTART;TZID=America/Los_Angeles:20261205T060000
-DTEND;TZID=America/Los_Angeles:20261205T220000
-SUMMARY:PF SE 82nd: Open 6:00 AM – 10:00 PM
-DESCRIPTION:Club opening hours (not classes) for Planet Fitness Portland SE
-  82nd (Clackamas).\nHours as published on planetfitness.com – confirm wi
- th the club before visiting.\nSource: https://www.planetfitness.com/gyms/p
- ortland-se-82nd-clackamas-or (hours data 5fb38fbc167b)
-LOCATION:Planet Fitness\, 10319 SE 82nd Ave\, Portland\, OR 97266
-URL:https://www.planetfitness.com/gyms/portland-se-82nd-clackamas-or
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:ac2e8cfc1e4faf9548529292deab333c@planet-fitness-hours-calendar
-DTSTAMP:20261123T134535Z
-DTSTART;TZID=America/Los_Angeles:20261205T060000
-DTEND;TZID=America/Los_Angeles:20261205T220000
-SUMMARY:PF Milwaukie: Open 6:00 AM – 10:00 PM
-DESCRIPTION:Club opening hours (not classes) for Planet Fitness Milwaukie (
- Hwy 224 & SE Oak St).\nHours as published on planetfitness.com – confirm
-  with the club before visiting.\nSource: https://www.planetfitness.com/gym
- s/milwaukie-hwy-224-se-oak-st-or (hours data 5fb38fbc167b)
-LOCATION:Planet Fitness\, 10898 SE Oak St\, Milwaukie\, OR 97222
-URL:https://www.planetfitness.com/gyms/milwaukie-hwy-224-se-oak-st-or
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:92c621afffc6774f2708a3c5ff6c30df@planet-fitness-hours-calendar
-DTSTAMP:20261123T134535Z
-DTSTART;TZID=America/Los_Angeles:20261206T060000
-DTEND;TZID=America/Los_Angeles:20261206T220000
-SUMMARY:PF Milwaukie: Open 6:00 AM – 10:00 PM
-DESCRIPTION:Club opening hours (not classes) for Planet Fitness Milwaukie (
- Hwy 224 & SE Oak St).\nHours as published on planetfitness.com – confirm
-  with the club before visiting.\nSource: https://www.planetfitness.com/gym
- s/milwaukie-hwy-224-se-oak-st-or (hours data 5fb38fbc167b)
-LOCATION:Planet Fitness\, 10898 SE Oak St\, Milwaukie\, OR 97222
-URL:https://www.planetfitness.com/gyms/milwaukie-hwy-224-se-oak-st-or
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:fa6c0cfdad7ccdf85020382510e08f1a@planet-fitness-hours-calendar
-DTSTAMP:20261123T134535Z
-DTSTART;TZID=America/Los_Angeles:20261206T060000
-DTEND;TZID=America/Los_Angeles:20261206T220000
-SUMMARY:PF SE 82nd: Open 6:00 AM – 10:00 PM
-DESCRIPTION:Club opening hours (not classes) for Planet Fitness Portland SE
-  82nd (Clackamas).\nHours as published on planetfitness.com – confirm wi
- th the club before visiting.\nSource: https://www.planetfitness.com/gyms/p
- ortland-se-82nd-clackamas-or (hours data 5fb38fbc167b)
-LOCATION:Planet Fitness\, 10319 SE 82nd Ave\, Portland\, OR 97266
-URL:https://www.planetfitness.com/gyms/portland-se-82nd-clackamas-or
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:c5bd9a1245790b703d1350103eb30119@planet-fitness-hours-calendar
 DTSTAMP:20261123T134535Z
 DTSTART;TZID=America/Los_Angeles:20261207T000000
@@ -2748,6 +2538,216 @@ DESCRIPTION:Club opening hours (not classes) for Planet Fitness Milwaukie (
  s/milwaukie-hwy-224-se-oak-st-or (hours data 5fb38fbc167b)
 LOCATION:Planet Fitness\, 10898 SE Oak St\, Milwaukie\, OR 97222
 URL:https://www.planetfitness.com/gyms/milwaukie-hwy-224-se-oak-st-or
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:08367ebf7aa98f2221ae20516e19ed37@planet-fitness-hours-calendar
+DTSTAMP:20261123T134535Z
+DTSTART;TZID=America/Los_Angeles:20270228T060000
+DTEND;TZID=America/Los_Angeles:20270228T220000
+SUMMARY:PF SE 82nd: Open 6:00 AM – 10:00 PM
+DESCRIPTION:Club opening hours (not classes) for Planet Fitness Portland SE
+  82nd (Clackamas).\nHours as published on planetfitness.com – confirm wi
+ th the club before visiting.\nSource: https://www.planetfitness.com/gyms/p
+ ortland-se-82nd-clackamas-or (hours data 5fb38fbc167b)
+LOCATION:Planet Fitness\, 10319 SE 82nd Ave\, Portland\, OR 97266
+URL:https://www.planetfitness.com/gyms/portland-se-82nd-clackamas-or
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:8b9170bc5d9681b8287e3409822c59da@planet-fitness-hours-calendar
+DTSTAMP:20261123T134535Z
+DTSTART;TZID=America/Los_Angeles:20270228T060000
+DTEND;TZID=America/Los_Angeles:20270228T220000
+SUMMARY:PF Milwaukie: Open 6:00 AM – 10:00 PM
+DESCRIPTION:Club opening hours (not classes) for Planet Fitness Milwaukie (
+ Hwy 224 & SE Oak St).\nHours as published on planetfitness.com – confirm
+  with the club before visiting.\nSource: https://www.planetfitness.com/gym
+ s/milwaukie-hwy-224-se-oak-st-or (hours data 5fb38fbc167b)
+LOCATION:Planet Fitness\, 10898 SE Oak St\, Milwaukie\, OR 97222
+URL:https://www.planetfitness.com/gyms/milwaukie-hwy-224-se-oak-st-or
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:14ab2c7e0f0a051d6df5aa43ef357a87@planet-fitness-hours-calendar
+DTSTAMP:20261123T134535Z
+DTSTART;TZID=America/Los_Angeles:20270301T000000
+DTEND;TZID=America/Los_Angeles:20270302T000000
+SUMMARY:PF Milwaukie: Open 24 hours
+DESCRIPTION:Club opening hours (not classes) for Planet Fitness Milwaukie (
+ Hwy 224 & SE Oak St).\nHours as published on planetfitness.com – confirm
+  with the club before visiting.\nSource: https://www.planetfitness.com/gym
+ s/milwaukie-hwy-224-se-oak-st-or (hours data 5fb38fbc167b)
+LOCATION:Planet Fitness\, 10898 SE Oak St\, Milwaukie\, OR 97222
+URL:https://www.planetfitness.com/gyms/milwaukie-hwy-224-se-oak-st-or
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:72ed782f7ef4c5984924de02c8719492@planet-fitness-hours-calendar
+DTSTAMP:20261123T134535Z
+DTSTART;TZID=America/Los_Angeles:20270301T000000
+DTEND;TZID=America/Los_Angeles:20270302T000000
+SUMMARY:PF SE 82nd: Open 24 hours
+DESCRIPTION:Club opening hours (not classes) for Planet Fitness Portland SE
+  82nd (Clackamas).\nHours as published on planetfitness.com – confirm wi
+ th the club before visiting.\nSource: https://www.planetfitness.com/gyms/p
+ ortland-se-82nd-clackamas-or (hours data 5fb38fbc167b)
+LOCATION:Planet Fitness\, 10319 SE 82nd Ave\, Portland\, OR 97266
+URL:https://www.planetfitness.com/gyms/portland-se-82nd-clackamas-or
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:3e46ebee6b17572dcc7310175b531401@planet-fitness-hours-calendar
+DTSTAMP:20261123T134535Z
+DTSTART;TZID=America/Los_Angeles:20270302T000000
+DTEND;TZID=America/Los_Angeles:20270303T000000
+SUMMARY:PF SE 82nd: Open 24 hours
+DESCRIPTION:Club opening hours (not classes) for Planet Fitness Portland SE
+  82nd (Clackamas).\nHours as published on planetfitness.com – confirm wi
+ th the club before visiting.\nSource: https://www.planetfitness.com/gyms/p
+ ortland-se-82nd-clackamas-or (hours data 5fb38fbc167b)
+LOCATION:Planet Fitness\, 10319 SE 82nd Ave\, Portland\, OR 97266
+URL:https://www.planetfitness.com/gyms/portland-se-82nd-clackamas-or
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:819fab644a3725d6a6e9cb20edaf6a05@planet-fitness-hours-calendar
+DTSTAMP:20261123T134535Z
+DTSTART;TZID=America/Los_Angeles:20270302T000000
+DTEND;TZID=America/Los_Angeles:20270303T000000
+SUMMARY:PF Milwaukie: Open 24 hours
+DESCRIPTION:Club opening hours (not classes) for Planet Fitness Milwaukie (
+ Hwy 224 & SE Oak St).\nHours as published on planetfitness.com – confirm
+  with the club before visiting.\nSource: https://www.planetfitness.com/gym
+ s/milwaukie-hwy-224-se-oak-st-or (hours data 5fb38fbc167b)
+LOCATION:Planet Fitness\, 10898 SE Oak St\, Milwaukie\, OR 97222
+URL:https://www.planetfitness.com/gyms/milwaukie-hwy-224-se-oak-st-or
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:054608bc7c81d262e9b0c1235122ac8e@planet-fitness-hours-calendar
+DTSTAMP:20261123T134535Z
+DTSTART;TZID=America/Los_Angeles:20270303T000000
+DTEND;TZID=America/Los_Angeles:20270304T000000
+SUMMARY:PF SE 82nd: Open 24 hours
+DESCRIPTION:Club opening hours (not classes) for Planet Fitness Portland SE
+  82nd (Clackamas).\nHours as published on planetfitness.com – confirm wi
+ th the club before visiting.\nSource: https://www.planetfitness.com/gyms/p
+ ortland-se-82nd-clackamas-or (hours data 5fb38fbc167b)
+LOCATION:Planet Fitness\, 10319 SE 82nd Ave\, Portland\, OR 97266
+URL:https://www.planetfitness.com/gyms/portland-se-82nd-clackamas-or
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:05c95a7041cc8bb22b53048b78693e8e@planet-fitness-hours-calendar
+DTSTAMP:20261123T134535Z
+DTSTART;TZID=America/Los_Angeles:20270303T000000
+DTEND;TZID=America/Los_Angeles:20270304T000000
+SUMMARY:PF Milwaukie: Open 24 hours
+DESCRIPTION:Club opening hours (not classes) for Planet Fitness Milwaukie (
+ Hwy 224 & SE Oak St).\nHours as published on planetfitness.com – confirm
+  with the club before visiting.\nSource: https://www.planetfitness.com/gym
+ s/milwaukie-hwy-224-se-oak-st-or (hours data 5fb38fbc167b)
+LOCATION:Planet Fitness\, 10898 SE Oak St\, Milwaukie\, OR 97222
+URL:https://www.planetfitness.com/gyms/milwaukie-hwy-224-se-oak-st-or
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:40c49449f2c08f8c198955b6cf990f6a@planet-fitness-hours-calendar
+DTSTAMP:20261123T134535Z
+DTSTART;TZID=America/Los_Angeles:20270304T000000
+DTEND;TZID=America/Los_Angeles:20270305T000000
+SUMMARY:PF Milwaukie: Open 24 hours
+DESCRIPTION:Club opening hours (not classes) for Planet Fitness Milwaukie (
+ Hwy 224 & SE Oak St).\nHours as published on planetfitness.com – confirm
+  with the club before visiting.\nSource: https://www.planetfitness.com/gym
+ s/milwaukie-hwy-224-se-oak-st-or (hours data 5fb38fbc167b)
+LOCATION:Planet Fitness\, 10898 SE Oak St\, Milwaukie\, OR 97222
+URL:https://www.planetfitness.com/gyms/milwaukie-hwy-224-se-oak-st-or
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:947a19deef333df482d9d582f0bce6cc@planet-fitness-hours-calendar
+DTSTAMP:20261123T134535Z
+DTSTART;TZID=America/Los_Angeles:20270304T000000
+DTEND;TZID=America/Los_Angeles:20270305T000000
+SUMMARY:PF SE 82nd: Open 24 hours
+DESCRIPTION:Club opening hours (not classes) for Planet Fitness Portland SE
+  82nd (Clackamas).\nHours as published on planetfitness.com – confirm wi
+ th the club before visiting.\nSource: https://www.planetfitness.com/gyms/p
+ ortland-se-82nd-clackamas-or (hours data 5fb38fbc167b)
+LOCATION:Planet Fitness\, 10319 SE 82nd Ave\, Portland\, OR 97266
+URL:https://www.planetfitness.com/gyms/portland-se-82nd-clackamas-or
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:6f9c7052a6a77aa7f6cfef7283b476cf@planet-fitness-hours-calendar
+DTSTAMP:20261123T134535Z
+DTSTART;TZID=America/Los_Angeles:20270305T000000
+DTEND;TZID=America/Los_Angeles:20270305T220000
+SUMMARY:PF SE 82nd: Open 12:00 AM – 10:00 PM
+DESCRIPTION:Club opening hours (not classes) for Planet Fitness Portland SE
+  82nd (Clackamas).\nHours as published on planetfitness.com – confirm wi
+ th the club before visiting.\nSource: https://www.planetfitness.com/gyms/p
+ ortland-se-82nd-clackamas-or (hours data 5fb38fbc167b)
+LOCATION:Planet Fitness\, 10319 SE 82nd Ave\, Portland\, OR 97266
+URL:https://www.planetfitness.com/gyms/portland-se-82nd-clackamas-or
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:8ba3f783918fd83e7f84a662feeda458@planet-fitness-hours-calendar
+DTSTAMP:20261123T134535Z
+DTSTART;TZID=America/Los_Angeles:20270305T000000
+DTEND;TZID=America/Los_Angeles:20270305T220000
+SUMMARY:PF Milwaukie: Open 12:00 AM – 10:00 PM
+DESCRIPTION:Club opening hours (not classes) for Planet Fitness Milwaukie (
+ Hwy 224 & SE Oak St).\nHours as published on planetfitness.com – confirm
+  with the club before visiting.\nSource: https://www.planetfitness.com/gym
+ s/milwaukie-hwy-224-se-oak-st-or (hours data 5fb38fbc167b)
+LOCATION:Planet Fitness\, 10898 SE Oak St\, Milwaukie\, OR 97222
+URL:https://www.planetfitness.com/gyms/milwaukie-hwy-224-se-oak-st-or
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:11bd1bbdd30a1905f7c036ba22751d2a@planet-fitness-hours-calendar
+DTSTAMP:20261123T134535Z
+DTSTART;TZID=America/Los_Angeles:20270306T060000
+DTEND;TZID=America/Los_Angeles:20270306T220000
+SUMMARY:PF Milwaukie: Open 6:00 AM – 10:00 PM
+DESCRIPTION:Club opening hours (not classes) for Planet Fitness Milwaukie (
+ Hwy 224 & SE Oak St).\nHours as published on planetfitness.com – confirm
+  with the club before visiting.\nSource: https://www.planetfitness.com/gym
+ s/milwaukie-hwy-224-se-oak-st-or (hours data 5fb38fbc167b)
+LOCATION:Planet Fitness\, 10898 SE Oak St\, Milwaukie\, OR 97222
+URL:https://www.planetfitness.com/gyms/milwaukie-hwy-224-se-oak-st-or
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:7ba16a521cb97f781c86beac3dc3470f@planet-fitness-hours-calendar
+DTSTAMP:20261123T134535Z
+DTSTART;TZID=America/Los_Angeles:20270306T060000
+DTEND;TZID=America/Los_Angeles:20270306T220000
+SUMMARY:PF SE 82nd: Open 6:00 AM – 10:00 PM
+DESCRIPTION:Club opening hours (not classes) for Planet Fitness Portland SE
+  82nd (Clackamas).\nHours as published on planetfitness.com – confirm wi
+ th the club before visiting.\nSource: https://www.planetfitness.com/gyms/p
+ ortland-se-82nd-clackamas-or (hours data 5fb38fbc167b)
+LOCATION:Planet Fitness\, 10319 SE 82nd Ave\, Portland\, OR 97266
+URL:https://www.planetfitness.com/gyms/portland-se-82nd-clackamas-or
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
